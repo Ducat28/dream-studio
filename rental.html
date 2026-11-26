@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Коммерческое предложение: Аренда массажных аппаратов в Минске — Dream Body</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="container nav-wrap">
+    <a href="index.html" class="logo">DREAM <span>BODY</span></a>
+    <nav>
+      <a href="index.html" class="">Услуги и цены</a>
+      <a href="diastasis.html" class="">Лечение диастаза</a>
+      <a href="rental.html" class="active">Аренда аппаратов (КП)</a>
+      <a href="index.html#contacts">Контакты</a>
+    </nav>
+    <a href="index.html#booking" class="btn">Записаться</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <span class="badge">Коммерческое предложение · B2B-партнёрство · Минск</span>
+    <h1>Аренда профессиональных <em>массажных аппаратов</em> для мастеров и студий</h1>
+    <p class="lead">Запустите направление аппаратной коррекции фигуры без вложений в покупку дорогостоящего оборудования. Передаём исправные, обслуженные аппараты с расходниками и инструктажем.</p>
+    <div class="hero-actions">
+      <a href="#rental-form" class="btn">Запросить условия и прайс аренды</a>
+      <a href="index.html" class="btn btn-outline">← На главную</a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-head">
+      <h2>Доступное оборудование в аренду</h2>
+      <p class="section-sub">Все аппараты проходят регулярное техническое обслуживание, имеют сертификаты и готовы к работе с первого дня.</p>
+    </div>
+    <div class="cards-grid">
+      <div class="card">
+        <div>
+          <div class="card-cat">Вакуум + Ролики / RF</div>
+          <div class="card-title">Аппарат вакуумно-роликового массажа и RF-лифтинга</div>
+          <div class="card-desc">Манипулы для работы по телу и лицу. Высокая мощность всасывания, стабильный прогрев, быстрая окупаемость (1–2 клиента в день полностью перекрывают аренду).</div>
+        </div>
+        <div>
+          <div class="price-row">
+            <span>Срок: от 1 суток / 1 месяца</span>
+            <span class="price-course">Выгодный тариф</span>
+          </div>
+          <a href="#rental-form" class="btn btn-outline" style="width:100%;">Забронировать аппарат</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-cat">Ультразвук + Лифтинг</div>
+          <div class="card-title">Комбайн коррекции фигуры (Кавитация + RF + Микротоки)</div>
+          <div class="card-desc">Многофункциональная станция для закрытия 80% запросов клиентов на похудение, устранение локальных жировых отложений и подтяжку кожи.</div>
+        </div>
+        <div>
+          <div class="price-row">
+            <span>Срок: от 1 суток / 1 месяца</span>
+            <span class="price-course">Популярный выбор</span>
+          </div>
+          <a href="#rental-form" class="btn btn-outline" style="width:100%;">Забронировать аппарат</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <div class="card-cat">Кабинет под ключ</div>
+          <div class="card-title">Субаренда оборудованного кабинета в Dream Body</div>
+          <div class="card-desc">Возможность принимать своих клиентов в нашей уютной студии у ст. м. Партизанская (ул. Жилуновича, 15) с использованием кушетки и аппаратов.</div>
+        </div>
+        <div>
+          <div class="price-row">
+            <span>График: посменно / почасово</span>
+            <span class="price-course">Без вложений</span>
+          </div>
+          <a href="#rental-form" class="btn btn-outline" style="width:100%;">Узнать свободные окна</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section style="background: var(--surface-alt);">
+  <div class="container two-col">
+    <div>
+      <h2>Преимущества сотрудничества с Dream Body</h2>
+      <ul class="list-check">
+        <li><strong>Официальный договор аренды</strong> для ИП и юридических лиц в Республике Беларусь.</li>
+        <li><strong>Постановка руки и протоколы работы:</strong> покажем рабочие режимы и сочетания процедур, которые дают максимальный результат клиентам.</li>
+        <li><strong>Оперативная подмена и сервис:</strong> в случае любой технической неисправности обеспечиваем сервисную поддержку.</li>
+        <li><strong>Гибкие условия выкупа:</strong> при долгосрочной аренде возможен зачёт арендных платежей в стоимость выкупа оборудования.</li>
+      </ul>
+    </div>
+    <div class="box" id="rental-form">
+      <h3>Получить коммерческое предложение</h3>
+      <form onsubmit="sendBooking(event, 'КП: Аренда массажного аппарата')">
+        <div class="form-group">
+          <label>Ваше имя / Название студии *</label>
+          <input type="text" name="name" required placeholder="Ирина / Студия эстетики">
+        </div>
+        <div class="form-group">
+          <label>Контактный телефон *</label>
+          <input type="tel" name="phone" required placeholder="+375 (29) 000-00-00">
+        </div>
+        <div class="form-group">
+          <label>Интересующий формат</label>
+          <select name="service">
+            <option value="Аренда аппарата на месяц">Долгосрочная аренда аппарата (от 1 месяца)</option>
+            <option value="Краткосрочная аренда аппарата">Краткосрочная аренда (от 1–3 суток)</option>
+            <option value="Субаренда кабинета с аппаратами">Субаренда оборудованного кабинета в Минске</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Комментарий</label>
+          <textarea name="comment" rows="2" placeholder="Какой аппарат интересует и планируемая дата старта"></textarea>
+        </div>
+        <button type="submit" class="btn" style="width:100%;">Запросить расчёт и договор</button>
+        <p class="legal-note">Нажимая кнопку, вы соглашаетесь с <a href="privacy.html">Политикой конфиденциальности</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>DREAM BODY</h4>
+        <p style="color:#d8bac5; margin-bottom:10px;">Студия массажа, аппаратной коррекции фигуры и послеродового восстановления в Минске.</p>
+        <p style="color:#b594a0;">Ежедневно: 09:00 – 21:00</p>
+      </div>
+      <div>
+        <h4>Направления</h4>
+        <a href="index.html#catalog">Каталог услуг и прайс</a>
+        <a href="diastasis.html">Программа лечения диастаза</a>
+        <a href="rental.html">Коммерческое предложение: аренда оборудования</a>
+      </div>
+      <div>
+        <h4>Документы</h4>
+        <a href="privacy.html">Политика конфиденциальности</a>
+        <a href="personal-data.html">Политика обработки персональных данных</a>
+      </div>
+      <div>
+        <h4>Локации и связь</h4>
+        <p style="color:#d8bac5; margin-bottom:6px;">г. Минск, ул. Жилуновича, 15, каб. 408 (ст. м. Партизанская)</p>
+        <p style="color:#d8bac5; margin-bottom:10px;">г. Минск, пр-т Партизанский, 12а</p>
+        <a href="https://www.instagram.com/dreambody__studio/" target="_blank">Instagram: @dreambody__studio</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Dream Body Minsk. Все права защищены.</span>
+      <span>Информация на сайте не является публичной офертой и медицинской услугой.</span>
+    </div>
+  </div>
+</footer>
+<script>
+function sendBooking(e, sourceTitle) {
+  e.preventDefault();
+  const form = e.target;
+  const name = form.querySelector('[name="name"]').value.trim();
+  const phone = form.querySelector('[name="phone"]').value.trim();
+  const service = form.querySelector('[name="service"]') ? form.querySelector('[name="service"]').value : sourceTitle;
+  const comment = form.querySelector('[name="comment"]') ? form.querySelector('[name="comment"]').value.trim() : '';
+  const text = `Здравствуйте, Dream Body!%0AЗаявка: ${encodeURIComponent(service)}%0AИмя: ${encodeURIComponent(name)}%0AТелефон: ${encodeURIComponent(phone)}${comment ? '%0AКомментарий: ' + encodeURIComponent(comment) : ''}`;
+  window.open(`https://www.instagram.com/dreambody__studio/`, '_blank');
+  alert(`Спасибо, ${name}! Ваша заявка на «${service}» сформирована. Сейчас откроется наш официальный профиль Instagram @dreambody__studio для подтверждения времени.`);
+  form.reset();
+}
+</script>
+</body>
+</html>
